@@ -1,0 +1,62 @@
+
+body {
+    margin: 0;
+    background-color:darkslateblue;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    color: whitesmoke;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+.scores{
+    display: flex;
+    justify-content: space-around;
+       
+}
+
+#scoreHome,#scoreGuest{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black;
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    color: red;
+    border-radius: 5px;
+    font-size: 60px;
+    font-family:'Orbitron';
+    margin-top: -10px;
+    
+}
+
+#botonesHome h5{
+    color: gray;
+    border: 1px solid gray;  
+}
+
+#botonesGuest h5{
+    color: gray;
+    border: 1px solid gray;  
+}
+
+
+#botonesHome,#botonesGuest{
+    margin-top: -60px;
+    display: flex;
+    justify-content: space-between;
+    width: 30%;
+    
+}
+
+.calculadoras{
+    display: flex;
+    justify-content:space-evenly;
+
+    
+}
+
